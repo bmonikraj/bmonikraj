@@ -11,8 +11,4 @@ Explore my research, publications, and professional experience here:
 
 ### 📈 GitHub Stats
 
-![GitHub Stats Card](https://ghstats.dev/api/card?username=bmonikraj&theme=ocean&custom_title=Monik+Raj+Behera)
-
-![Contribution Sparkline](https://ghstats.dev/api/sparkline?username=bmonikraj&theme=ocean&days=30&width=320&height=80)
-
-![Top Languages](https://ghstats.dev/api/langs?username=bmonikraj&theme=ocean&custom_title=Monik+Raj+Behera)
+![Stats](./profile/stats.svg)
